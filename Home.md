@@ -9,10 +9,13 @@ Have finalized the technical stack for the application and added Selenium as the
 
 ## 09/02/2022 - Team Meeting 9:00AM
 
-We came up with the prototype design for the front-end UI and have decided the table structure and attributes for the same. And added Kevin, as the collaborator for the project repo in Git hub.
+We came up with the prototype design for the front-end UI and have decided on the table structure and attributes for the same. And added Kevin, as the collaborator for the project repo in Git hub.
 
-## 09/09/2022 - Team Meeting 9:00AM:
-Have discussed about the front-end pages and prototype with the instructor.
-Discussed about the back-end tables and the instructor suggested for addition of tables and changes in the ER diagram.
-Also, suggested to figure out how to integrate Spring application and front-end
+## 09/09/2022 - Team Meeting 9:00 AM:
+Have discussed the front-end pages and prototype with the instructor.
+Discussed the back-end tables and the instructor suggested the addition of tables and changes in the ER diagram.
+Also, suggested figuring out how to integrate the Spring application and front-end
 Suggested to design test case templates for all UI pages involved in Project.
+
+## 09/14/2022 - Team Meeting 9:00AM
+Had an interaction with the client regarding the functionalities planned and provided updates to the client. The client wants to see the functionalities on the backend. The team will be working on the backend functionalities.
