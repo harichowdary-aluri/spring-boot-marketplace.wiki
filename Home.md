@@ -19,3 +19,6 @@ Suggested to design test case templates for all UI pages involved in Project.
 
 ## 09/14/2022 - Team Meeting 9:00AM
 Had an interaction with the client regarding the functionalities planned and provided updates to the client. The client wants to see the functionalities on the backend. The team will be working on the backend functionalities.
+
+## 09/23/2022 - Team Meeting 9:00AM
+Had an interaction with the client and presented the end to end implementation related to student and product registration API. Suggested few changes in ER schema, attributes related to the Product entity and changes in Github README file. 
