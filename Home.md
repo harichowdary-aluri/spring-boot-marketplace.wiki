@@ -22,3 +22,9 @@ Had an interaction with the client regarding the functionalities planned and pro
 
 ## 09/23/2022 - Team Meeting 9:00AM
 Had an interaction with the client and presented the end to end implementation related to student and product registration API. Suggested few changes in ER schema, attributes related to the Product entity and changes in Github README file. 
+
+## 09/28/2022 - Team Meeting 9:00AM
+Presented Workshop On Different frameworks like Angular, Bootstrap and Selenium.
+
+##10/03/2022 - Team Meeting 9.35 AM  to 9.50 AM
+Presented Midterm presentation on Project and future implementations.
