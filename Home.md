@@ -28,3 +28,11 @@ Presented Workshop On Different frameworks like Angular, Bootstrap and Selenium.
 
 ## 10/03/2022 - Team Meeting 9.35 AM  to 9.50 AM
 Presented Midterm presentation on Project and future implementations.
+## 10/12/2022 - Team meating 9.00AM
+•	Presented the flow of the application and the tasks performed as an individual in the project update.
+•	Discussed the issue with the remote database hosting
+•	Analyzed that ER Diagram can be changed based on the functionalities.
+•	Need to work on the buyer and seller UI Interaction with the screen
+•	Need to completely figure out the attributes involved in the Categories.
+ 
+
