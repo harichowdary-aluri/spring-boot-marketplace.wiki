@@ -60,9 +60,9 @@ Presented Midterm presentation on Project and future implementations.
 -	Work on different categories API integration
 
 ## 10/26/2022 - Team meating 9.00AM <a name="10/26"></a>
--       Explained project status which includes updation of ER, different cloud databases limit 
--       Need to choose appropriate database.
--       Work on Filters
+-       Explained project status which includes updation of ER, different cloud databases limit. 
+-	Need to choose appropriate database.
+-	Work on Filters.
 -       Work on other UI Frameworks.
- 
+
 
