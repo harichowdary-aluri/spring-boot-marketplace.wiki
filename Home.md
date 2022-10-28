@@ -9,6 +9,9 @@
 - [Week 08 (10/03/2022)](#10/03)
 - [Week 09 (10/12/2022)](#10/12)
 - [Week 10 (10/19/2022)](#10/19)
+- [Week 11 (10/26/2022)](#10/26)
+
+
 
 
 ## 08/29/2022 - Team Meeting 9:00AM <a name="08/29"></a>
@@ -22,7 +25,7 @@ Have finalized the technical stack for the application and added Selenium as the
 
 ## 09/02/2022 - Team Meeting 9:00AM <a name="09/02"></a>
 
-We came up with the prototype design for the front-end UI and have decided on the table structure and attributes for the same. And added Kevin, as the collaborator for the project repo in Git hub.
+-We came up with the prototype design for the front-end UI and have decided on the table structure and attributes for the same. And added Kevin, as the collaborator for the project repo in Git hub.
 
 ## 09/09/2022 - Team Meeting 9:00 AM: <a name="09/09"></a>
 Have discussed the front-end pages and prototype with the instructor.
@@ -50,11 +53,16 @@ Presented Midterm presentation on Project and future implementations.
 -	Need to completely figure out the attributes involved in the Categories.
 
 ## 10/19/2022 - Team meating 9.00AM <a name="10/19"></a>
--	Explained the instructor about the modofied functionality
+-	Explained the instructor about the modified functionality
 -	Presented the modified ER diagram according to the changes in the functionalities
 -	Need to work on remote database as suggested by the instructor
 -	Resolve the issues with the image insertion into the database from the front-end
 -	Work on different categories API integration
 
+## 10/26/2022 - Team meating 9.00AM <a name="10/26"></a>
+-       Explained project status which includes updation of ER, different cloud databases limit 
+`       Need to choose appropriate database.
+`       Work on Filters
+-       Work on other UI Frameworks.
  
 
