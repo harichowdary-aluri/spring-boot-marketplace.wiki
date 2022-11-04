@@ -10,6 +10,7 @@
 - [Week 09 (10/12/2022)](#10/12)
 - [Week 10 (10/19/2022)](#10/19)
 - [Week 11 (10/26/2022)](#10/26)
+- [Week 11 (10/31/2022)](#10/31)
 
 
 
@@ -64,5 +65,9 @@ Presented Midterm presentation on Project and future implementations.
 -	Presented the modified ER diagram according to the changes in the functionalities
 -	Need to choose appropriate remote database as suggested by the instructor
 -	Work on Filters Work on other UI Frameworks.
+
+## 10/31/2022 - Team meating 9.00AM <a name="10/31"></a>
+-	Presented the workshop on ComponentBasedArchitecture, Angular, Selenium, and Spring Boot
+
 
 
