@@ -69,5 +69,9 @@ Presented Midterm presentation on Project and future implementations.
 ## 10/31/2022 - Team meating 9.00AM <a name="10/31"></a>
 -	Presented the workshop on ComponentBasedArchitecture, Angular, Selenium, and Spring Boot
 
+## 11/07/2022 - Team meating 9.00AM <a name="11/07"></a>
+-	Midterm presentation on basic introduction of project, the E-R diagram, Amazon RDS, Product Registration and JPA Repository.
+
+
 
 
