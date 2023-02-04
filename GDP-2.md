@@ -3,3 +3,9 @@ Explained previous project of GDP 1 and future implimentations of project
 
 ### Week2 (1/16/2023):
 Stated working on buy functinality and trying to resolve issue in ads page
+
+### Week3 (1/25/2023):
+Explain how the images are stored in S3 buckets and storing of S3 links in database.Explained challanges in ads and buy functionalities 
+
+### Week4 (2/1/2023):
+Demonstrate the flow of buy and sell functionalities and need to explain the makeup plans suggested by client.
