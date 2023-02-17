@@ -9,3 +9,6 @@ Explain how the images are stored in S3 buckets and storing of S3 links in datab
 
 ### Week4 (2/1/2023):
 Demonstrate the flow of buy and sell functionalities and need to explain the makeup plans suggested by client.
+
+### Week5 (2/8/2023):
+Done with image insertion and retrivel of images from s3 and used this links to complete sell and buy functionality. Demostrated the seller and buyer functionalities.
