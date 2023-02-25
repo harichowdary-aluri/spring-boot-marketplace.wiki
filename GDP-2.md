@@ -12,3 +12,10 @@ Demonstrate the flow of buy and sell functionalities and need to explain the mak
 
 ### Week5 (2/8/2023):
 Done with image insertion and retrivel of images from s3 and used this links to complete sell and buy functionality. Demostrated the seller and buyer functionalities.
+
+### Week6 (2/15/2023):
+Completed Update ads page and responsive UI for the Application. Need to integrate Forget password backend with front end
+
+
+### Week7 (2/22/2023):
+Done with the profile update for user backend. Need to complete dialler in Buy Page.
