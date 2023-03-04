@@ -19,3 +19,6 @@ Completed Update ads page and responsive UI for the Application. Need to integra
 
 ### Week7 (2/22/2023):
 Done with the profile update for user backend. Need to complete dialler in Buy Page.
+
+### Week8 (2/27/2023):
+Done with profile update functionality. Done setup of infrastructure for migration of application into Amazon EC2 instance.Done with Midterm presentation 
