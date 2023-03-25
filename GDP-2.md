@@ -22,3 +22,10 @@ Done with the profile update for user backend. Need to complete dialler in Buy P
 
 ### Week8 (2/27/2023):
 Done with profile update functionality. Done setup of infrastructure for migration of application into Amazon EC2 instance.Done with Midterm presentation 
+
+### Week9 (3/6/2023):
+    done with update profile front-end and back-end
+### Week10 (3/13/2023):
+     Done with front-end changes and implemented State maintainence
+### Week11 (3/20/2023):
+Explained Workshop-2 ppt. Worked on Routes fixing in front-end and forget password OTP sending in backend. Tried back-end code deployment in AWS
