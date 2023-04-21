@@ -32,4 +32,8 @@
 ### Week12(3/27/2023):
      Deployed Application successfully in EC2 instance.Professor tested the application and explained few changes in UI.
 ### Week13(4/7/2023):
-     Demonstrated application to kevin. Started documentation work using overleaf.Showed Midterm 2 ppt to professor.
+     Demonstrated application to kevin.Showed Midterm 2 ppt to professor.
+### Week14(4/14/2023):
+     Done with midterm presentation.Completed Web application Marketplace for northwest and started testing of application.
+### Week15(4/21/2023):
+     Working on Documentation of project
