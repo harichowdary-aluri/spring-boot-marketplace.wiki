@@ -36,4 +36,4 @@
 ### Week14(4/14/2023):
      Done with midterm presentation.Completed Web application Marketplace for northwest and started testing of application.
 ### Week15(4/21/2023):
-     Working on Documentation of project
+     Working on Documentation of project. Showed updated UI to client.
